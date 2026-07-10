@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: irtiqaa-backend
+    env: python
+    buildCommand: pip install -r requirements.txt && python install_adal.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ADAL_RUNTIME_PATH
+        value: /opt/render/project/src/backend/adal_runtime/bin/adal

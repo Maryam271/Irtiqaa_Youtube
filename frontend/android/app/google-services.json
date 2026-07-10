@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1091471612210",
+    "project_id": "modular-goal-architect",
+    "storage_bucket": "modular-goal-architect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091471612210:android:978b5f86f5f8329a8a9f2b",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1091471612210-f1ei5cb7ajomj51p58ilbamfd45t0m7l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6-6BVS2wjRP7XZCexC0vK44_InE448wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1091471612210-f1ei5cb7ajomj51p58ilbamfd45t0m7l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

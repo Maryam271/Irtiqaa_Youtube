@@ -261,3 +261,34 @@ node_modules/
 dist/
 =======
 >>>>>>> 61e84447f16304146df3a85ea3b5a996de76612d
+
+# Node
+node_modules/
+frontend-react/node_modules/
+
+# Adal runtime
+backend/adal_runtime/
+
+# Build
+dist/
+build/
+.vite/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Temporary media
+*.part
+*.mp3
+*.mp4
+*.webm
